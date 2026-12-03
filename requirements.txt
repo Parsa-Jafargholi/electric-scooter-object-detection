@@ -1,0 +1,9 @@
+ultralytics==8.4.223
+roboflow==1.7.4
+pandas
+matplotlib
+Pillow
+PyYAML
+ipython
+jupyter
+# Install the appropriate CUDA-enabled PyTorch build for your environment separately.

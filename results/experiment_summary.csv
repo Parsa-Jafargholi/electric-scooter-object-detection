@@ -1,0 +1,5 @@
+model,setup,colab_val_map50_95,colab_val_fallen_recall,colab_test_map50,colab_test_map50_95,colab_test_fallen_recall,colab_test_fallen_precision,colab_train_min,local_train_min,colab_inference_ms_per_image,local_inference_ms_per_image,local_test_map50_95
+YOLOv9s,Baseline,0.622,0.659,0.881,0.675,0.762,0.855,4.4,2.5,11.3,4.7,0.657
+YOLOv9s,Augmented,0.699,0.878,0.876,0.703,0.905,0.755,11.5,5.8,10.0,4.7,0.745
+YOLO12s,Baseline,0.583,0.683,0.821,0.645,0.772,0.73,5.6,2.8,9.7,5.4,0.59
+YOLO12s,Augmented,0.657,0.718,0.846,0.698,0.789,0.892,11.6,6.9,9.8,5.4,0.68
