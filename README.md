@@ -4,6 +4,8 @@ A computer vision research project for detecting fallen and upright rental e-sco
 
 [Notebook](notebooks/scooter_object_detection.ipynb) · [Dataset setup](data/README.md) · [Experiment results (CSV)](results/experiment_summary.csv)
 
+![Scooter detection workflow from 392 annotated street photos through grouped splitting and YOLO model selection to held-out test results](assets/scooter-object-detection-overview.webp)
+
 ## Highlights
 
 - 392 manually annotated photographs, 772 bounding boxes and two object classes.
